@@ -1,0 +1,96 @@
+{
+    "metadata": {
+        "author": "Эпов А.Г.",
+        "defaultName": "Круглый арматурный каркас",
+        "description": "Круглый арматурный каркас",
+        "version": "0.0.1"
+    },
+    "styleParameters": [
+        {
+            "name": "General",
+            "text": "Общие",
+            "params": [
+                {
+                    "name": "Height",
+                    "text": "Высота",
+                    "type": "Length",
+                    "default": "3000",
+                    "min": "100",
+                    "max": "12000"
+                },
+                {
+                    "name": "Diameter",
+                    "text": "Диаметр",
+                    "type": "Length",
+                    "default": "250",
+                    "min": "50",
+                    "max": "10000"
+                }
+            ]
+        },
+        {
+            "name": "LongitudinalReinforcement",
+            "text": "Продольное армирование",
+            "params": [
+                {
+                    "entityTypeId": "608edb78-96f3-40a6-a0ec-71000105581b",
+                    "name": "RebarStyleId",
+                    "text": "Арматурный стержень",
+                    "type": "Id"
+                },
+                {
+                    "name": "NumberRebars",
+                    "text": "Количество арматурных стержней",
+                    "type": "Integer",
+                    "default": "4",
+                    "min": "3",
+                    "max": "50"                    
+                },
+                {
+                    "name": "AnchoringLength",
+                    "text": "Длина выпусков",
+                    "type": "Length",
+                    "default": "0",
+                    "min": "0",
+                    "max": "12000"
+                },
+                {
+                    "name": "BottomEndOverhang",
+                    "text": "Свободный конец снизу",
+                    "type": "Length",
+                    "default": "25",
+                    "min": "0",
+                    "max": "1000"
+                },
+                {
+                    "name": "TopEndOverhang",
+                    "text": "Свободный конец сверху",
+                    "type": "Length",
+                    "default": "25",
+                    "min": "0",
+                    "max": "1000"
+                }
+            ]
+        },
+        {
+            "name": "TransverseReinforcement",
+            "text": "Поперечное армирование",
+            "params": [
+                {
+                    "entityTypeId": "608edb78-96f3-40a6-a0ec-71000105581b",
+                    "name": "RebarStyleId",
+                    "text": "Арматурный стержень",
+                    "type": "Id"
+                },
+                {
+                    "name": "ReinforcementStep",
+                    "text": "Шаг арматуры",
+                    "type": "Length",
+                    "default": 200,
+                    "min": 20,
+                    "max": 1500
+                }
+            ]
+        }
+    ]
+}
